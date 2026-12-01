@@ -1,0 +1,34 @@
+{
+  "source": "SETTRADE rights-benefits (XD เงินปันผล)",
+  "generated_at": "2026-12-01T13:16:00+07:00",
+  "year_from": 2026,
+  "symbol": "ADVANC",
+  "company": "บริษัท แอดวานซ์ อินโฟร์ เซอร์วิส จำกัด (มหาชน)",
+  "status": "ok",
+  "checked_at": "2026-12-01T13:16:00+07:00",
+  "last_success_at": "2026-12-01T13:16:00+07:00",
+  "source_url": "https://www.settrade.com/th/equities/quote/ADVANC/rights-benefits",
+  "dividends": [
+    {
+      "xd_date": "2026-02-27",
+      "payment_date": "2026-04-30",
+      "record_date": "2026-03-02",
+      "dps": "27.41",
+      "currency": "THB",
+      "operating_period": "1 ก.ค. 2568 - 31 ธ.ค. 2568",
+      "dividend_source": "ปันผลจากกำไรสุทธิและกำไรสะสม",
+      "remark": null
+    },
+    {
+      "xd_date": "2026-08-19",
+      "payment_date": "2026-09-03",
+      "record_date": "2026-08-20",
+      "dps": "8.69",
+      "currency": "THB",
+      "operating_period": "1 ม.ค. 2569 - 30 มิ.ย. 2569",
+      "dividend_source": "ปันผลจากกำไรสุทธิ",
+      "remark": null
+    }
+  ],
+  "note": null
+}

@@ -1,0 +1,24 @@
+{
+  "source": "SETTRADE rights-benefits (XD เงินปันผล)",
+  "generated_at": "2026-12-01T13:16:00+07:00",
+  "year_from": 2026,
+  "symbol": "CPN",
+  "company": "บริษัท เซ็นทรัลพัฒนา จำกัด (มหาชน)",
+  "status": "ok",
+  "checked_at": "2026-12-01T13:16:00+07:00",
+  "last_success_at": "2026-12-01T13:16:00+07:00",
+  "source_url": "https://www.settrade.com/th/equities/quote/CPN/rights-benefits",
+  "dividends": [
+    {
+      "xd_date": "2026-03-09",
+      "payment_date": "2026-05-19",
+      "record_date": "2026-03-10",
+      "dps": "2.40",
+      "currency": "THB",
+      "operating_period": "1 ม.ค. 2568 - 31 ธ.ค. 2568",
+      "dividend_source": "ปันผลจากกำไรสุทธิ",
+      "remark": null
+    }
+  ],
+  "note": null
+}

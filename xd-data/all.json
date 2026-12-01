@@ -1,0 +1,328 @@
+{
+  "source": "SETTRADE rights-benefits (XD เงินปันผล)",
+  "generated_at": "2026-12-01T13:16:00+07:00",
+  "year_from": 2026,
+  "results": [
+    {
+      "symbol": "ADVANC",
+      "company": "บริษัท แอดวานซ์ อินโฟร์ เซอร์วิส จำกัด (มหาชน)",
+      "status": "ok",
+      "checked_at": "2026-12-01T13:16:00+07:00",
+      "last_success_at": "2026-12-01T13:16:00+07:00",
+      "source_url": "https://www.settrade.com/th/equities/quote/ADVANC/rights-benefits",
+      "dividends": [
+        {
+          "xd_date": "2026-02-27",
+          "payment_date": "2026-04-30",
+          "record_date": "2026-03-02",
+          "dps": "27.41",
+          "currency": "THB",
+          "operating_period": "1 ก.ค. 2568 - 31 ธ.ค. 2568",
+          "dividend_source": "ปันผลจากกำไรสุทธิและกำไรสะสม",
+          "remark": null
+        },
+        {
+          "xd_date": "2026-08-19",
+          "payment_date": "2026-09-03",
+          "record_date": "2026-08-20",
+          "dps": "8.69",
+          "currency": "THB",
+          "operating_period": "1 ม.ค. 2569 - 30 มิ.ย. 2569",
+          "dividend_source": "ปันผลจากกำไรสุทธิ",
+          "remark": null
+        }
+      ],
+      "note": null
+    },
+    {
+      "symbol": "AP",
+      "company": "บริษัท เอพี (ไทยแลนด์) จำกัด (มหาชน)",
+      "status": "ok",
+      "checked_at": "2026-12-01T13:16:00+07:00",
+      "last_success_at": "2026-12-01T13:16:00+07:00",
+      "source_url": "https://www.settrade.com/th/equities/quote/AP/rights-benefits",
+      "dividends": [
+        {
+          "xd_date": "2026-05-06",
+          "payment_date": "2026-05-21",
+          "record_date": "2026-05-07",
+          "dps": "0.52",
+          "currency": "THB",
+          "operating_period": "1 ม.ค. 2568 - 31 ธ.ค. 2568",
+          "dividend_source": "ปันผลจากกำไรสุทธิ",
+          "remark": null
+        }
+      ],
+      "note": null
+    },
+    {
+      "symbol": "BCP",
+      "company": "บริษัท บางจาก คอร์ปอเรชั่น จำกัด (มหาชน)",
+      "status": "ok",
+      "checked_at": "2026-12-01T13:16:00+07:00",
+      "last_success_at": "2026-12-01T13:16:00+07:00",
+      "source_url": "https://www.settrade.com/th/equities/quote/BCP/rights-benefits",
+      "dividends": [
+        {
+          "xd_date": "2026-03-02",
+          "payment_date": "2026-04-24",
+          "record_date": "2026-03-04",
+          "dps": "1.05",
+          "currency": "THB",
+          "operating_period": null,
+          "dividend_source": "ปันผลจากกำไรสะสม",
+          "remark": null
+        },
+        {
+          "xd_date": "2026-09-07",
+          "payment_date": "2026-09-17",
+          "record_date": "2026-09-08",
+          "dps": "3.00",
+          "currency": "THB",
+          "operating_period": null,
+          "dividend_source": "ปันผลจากกำไรสะสม",
+          "remark": null
+        }
+      ],
+      "note": null
+    },
+    {
+      "symbol": "PTT",
+      "company": "บริษัท ปตท. จำกัด (มหาชน)",
+      "status": "ok",
+      "checked_at": "2026-12-01T13:16:00+07:00",
+      "last_success_at": "2026-12-01T13:16:00+07:00",
+      "source_url": "https://www.settrade.com/th/equities/quote/PTT/rights-benefits",
+      "dividends": [
+        {
+          "xd_date": "2026-03-05",
+          "payment_date": "2026-04-28",
+          "record_date": "2026-03-06",
+          "dps": "1.40",
+          "currency": "THB",
+          "operating_period": null,
+          "dividend_source": "ปันผลจากกำไรสะสม",
+          "remark": null
+        },
+        {
+          "xd_date": "2026-10-07",
+          "payment_date": "2026-10-22",
+          "record_date": "2026-10-08",
+          "dps": "1.40",
+          "currency": "THB",
+          "operating_period": "1 ม.ค. 2569 - 30 มิ.ย. 2569",
+          "dividend_source": "ปันผลจากกำไรสุทธิและกำไรสะสม",
+          "remark": null
+        }
+      ],
+      "note": null
+    },
+    {
+      "symbol": "PTTEP",
+      "company": "บริษัท ปตท.สำรวจและผลิตปิโตรเลียม จำกัด (มหาชน)",
+      "status": "ok",
+      "checked_at": "2026-12-01T13:16:00+07:00",
+      "last_success_at": "2026-12-01T13:16:00+07:00",
+      "source_url": "https://www.settrade.com/th/equities/quote/PTTEP/rights-benefits",
+      "dividends": [
+        {
+          "xd_date": "2026-02-23",
+          "payment_date": "2026-04-22",
+          "record_date": "2026-02-24",
+          "dps": "4.65",
+          "currency": "THB",
+          "operating_period": null,
+          "dividend_source": "ปันผลจากกำไรสะสม",
+          "remark": null
+        },
+        {
+          "xd_date": "2026-08-14",
+          "payment_date": "2026-08-28",
+          "record_date": "2026-08-17",
+          "dps": "4.50",
+          "currency": "THB",
+          "operating_period": "1 ม.ค. 2569 - 30 มิ.ย. 2569",
+          "dividend_source": "ปันผลจากกำไรสุทธิและกำไรสะสม",
+          "remark": null
+        }
+      ],
+      "note": null
+    },
+    {
+      "symbol": "SPALI",
+      "company": "บริษัท ศุภาลัย จำกัด (มหาชน)",
+      "status": "ok",
+      "checked_at": "2026-12-01T13:16:00+07:00",
+      "last_success_at": "2026-12-01T13:16:00+07:00",
+      "source_url": "https://www.settrade.com/th/equities/quote/SPALI/rights-benefits",
+      "dividends": [
+        {
+          "xd_date": "2026-05-06",
+          "payment_date": "2026-05-19",
+          "record_date": "2026-05-07",
+          "dps": "0.70",
+          "currency": "THB",
+          "operating_period": "1 ก.ค. 2568 - 31 ธ.ค. 2568",
+          "dividend_source": "ปันผลจากกำไรสุทธิ",
+          "remark": null
+        },
+        {
+          "xd_date": "2026-08-25",
+          "payment_date": "2026-09-10",
+          "record_date": "2026-08-26",
+          "dps": "0.55",
+          "currency": "THB",
+          "operating_period": "1 ม.ค. 2569 - 30 มิ.ย. 2569",
+          "dividend_source": "ปันผลจากกำไรสุทธิ",
+          "remark": null
+        }
+      ],
+      "note": null
+    },
+    {
+      "symbol": "ITC",
+      "company": "บริษัท ไอ-เทล คอร์ปอเรชั่น จำกัด (มหาชน)",
+      "status": "ok",
+      "checked_at": "2026-12-01T13:16:00+07:00",
+      "last_success_at": "2026-12-01T13:16:00+07:00",
+      "source_url": "https://www.settrade.com/th/equities/quote/ITC/rights-benefits",
+      "dividends": [
+        {
+          "xd_date": "2026-03-02",
+          "payment_date": "2026-04-24",
+          "record_date": "2026-03-04",
+          "dps": "0.45",
+          "currency": "THB",
+          "operating_period": "1 ก.ค. 2568 - 31 ธ.ค. 2568",
+          "dividend_source": "ปันผลจากกำไรสุทธิ",
+          "remark": null
+        },
+        {
+          "xd_date": "2026-08-11",
+          "payment_date": "2026-08-26",
+          "record_date": "2026-08-13",
+          "dps": "0.55",
+          "currency": "THB",
+          "operating_period": "1 ม.ค. 2569 - 30 มิ.ย. 2569",
+          "dividend_source": "ปันผลจากกำไรสุทธิและกำไรสะสม",
+          "remark": null
+        }
+      ],
+      "note": null
+    },
+    {
+      "symbol": "WHA",
+      "company": "บริษัท ดับบลิวเอชเอ คอร์ปอเรชั่น จำกัด (มหาชน)",
+      "status": "ok",
+      "checked_at": "2026-12-01T13:16:00+07:00",
+      "last_success_at": "2026-12-01T13:16:00+07:00",
+      "source_url": "https://www.settrade.com/th/equities/quote/WHA/rights-benefits",
+      "dividends": [
+        {
+          "xd_date": "2026-05-11",
+          "payment_date": "2026-05-28",
+          "record_date": "2026-05-12",
+          "dps": "0.1438",
+          "currency": "THB",
+          "operating_period": "1 ม.ค. 2568 - 31 ธ.ค. 2568",
+          "dividend_source": "ปันผลจากกำไรสุทธิและกำไรสะสม",
+          "remark": null
+        },
+        {
+          "xd_date": "2026-11-26",
+          "payment_date": "2026-12-11",
+          "record_date": "2026-11-27",
+          "dps": "0.0669",
+          "currency": "THB",
+          "operating_period": "1 ม.ค. 2569 - 30 ก.ย. 2569",
+          "dividend_source": "ปันผลจากกำไรสุทธิ",
+          "remark": null
+        }
+      ],
+      "note": null
+    },
+    {
+      "symbol": "TU",
+      "company": "บริษัท ไทยยูเนี่ยน กรุ๊ป จำกัด (มหาชน)",
+      "status": "ok",
+      "checked_at": "2026-12-01T13:16:00+07:00",
+      "last_success_at": "2026-12-01T13:16:00+07:00",
+      "source_url": "https://www.settrade.com/th/equities/quote/TU/rights-benefits",
+      "dividends": [
+        {
+          "xd_date": "2026-03-02",
+          "payment_date": "2026-04-24",
+          "record_date": "2026-03-04",
+          "dps": "0.35",
+          "currency": "THB",
+          "operating_period": "1 ก.ค. 2568 - 31 ธ.ค. 2568",
+          "dividend_source": "ปันผลจากกำไรสุทธิ",
+          "remark": null
+        },
+        {
+          "xd_date": "2026-08-14",
+          "payment_date": "2026-08-28",
+          "record_date": "2026-08-17",
+          "dps": "0.40",
+          "currency": "THB",
+          "operating_period": "1 ม.ค. 2569 - 30 มิ.ย. 2569",
+          "dividend_source": "ปันผลจากกำไรสุทธิและกำไรสะสม",
+          "remark": null
+        }
+      ],
+      "note": null
+    },
+    {
+      "symbol": "AYUD",
+      "company": "บริษัท อลิอันซ์ อยุธยา แคปปิตอล จำกัด (มหาชน)",
+      "status": "ok",
+      "checked_at": "2026-12-01T13:16:00+07:00",
+      "last_success_at": "2026-12-01T13:16:00+07:00",
+      "source_url": "https://www.settrade.com/th/equities/quote/AYUD/rights-benefits",
+      "dividends": [
+        {
+          "xd_date": "2026-05-07",
+          "payment_date": "2026-05-29",
+          "record_date": "2026-05-08",
+          "dps": "1.67",
+          "currency": "THB",
+          "operating_period": "1 ม.ค. 2568 - 31 ธ.ค. 2568",
+          "dividend_source": "ปันผลจากกำไรสุทธิและกำไรสะสม",
+          "remark": null
+        },
+        {
+          "xd_date": "2026-08-26",
+          "payment_date": "2026-09-11",
+          "record_date": "2026-08-27",
+          "dps": "0.90",
+          "currency": "THB",
+          "operating_period": null,
+          "dividend_source": "ปันผลจากกำไรสะสม",
+          "remark": null
+        }
+      ],
+      "note": null
+    },
+    {
+      "symbol": "CPN",
+      "company": "บริษัท เซ็นทรัลพัฒนา จำกัด (มหาชน)",
+      "status": "ok",
+      "checked_at": "2026-12-01T13:16:00+07:00",
+      "last_success_at": "2026-12-01T13:16:00+07:00",
+      "source_url": "https://www.settrade.com/th/equities/quote/CPN/rights-benefits",
+      "dividends": [
+        {
+          "xd_date": "2026-03-09",
+          "payment_date": "2026-05-19",
+          "record_date": "2026-03-10",
+          "dps": "2.40",
+          "currency": "THB",
+          "operating_period": "1 ม.ค. 2568 - 31 ธ.ค. 2568",
+          "dividend_source": "ปันผลจากกำไรสุทธิ",
+          "remark": null
+        }
+      ],
+      "note": null
+    }
+  ]
+}

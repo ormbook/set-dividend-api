@@ -1,0 +1,34 @@
+{
+  "source": "SETTRADE rights-benefits (XD เงินปันผล)",
+  "generated_at": "2026-12-01T13:16:00+07:00",
+  "year_from": 2026,
+  "symbol": "SPALI",
+  "company": "บริษัท ศุภาลัย จำกัด (มหาชน)",
+  "status": "ok",
+  "checked_at": "2026-12-01T13:16:00+07:00",
+  "last_success_at": "2026-12-01T13:16:00+07:00",
+  "source_url": "https://www.settrade.com/th/equities/quote/SPALI/rights-benefits",
+  "dividends": [
+    {
+      "xd_date": "2026-05-06",
+      "payment_date": "2026-05-19",
+      "record_date": "2026-05-07",
+      "dps": "0.70",
+      "currency": "THB",
+      "operating_period": "1 ก.ค. 2568 - 31 ธ.ค. 2568",
+      "dividend_source": "ปันผลจากกำไรสุทธิ",
+      "remark": null
+    },
+    {
+      "xd_date": "2026-08-25",
+      "payment_date": "2026-09-10",
+      "record_date": "2026-08-26",
+      "dps": "0.55",
+      "currency": "THB",
+      "operating_period": "1 ม.ค. 2569 - 30 มิ.ย. 2569",
+      "dividend_source": "ปันผลจากกำไรสุทธิ",
+      "remark": null
+    }
+  ],
+  "note": null
+}

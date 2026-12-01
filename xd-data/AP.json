@@ -1,0 +1,24 @@
+{
+  "source": "SETTRADE rights-benefits (XD เงินปันผล)",
+  "generated_at": "2026-12-01T13:16:00+07:00",
+  "year_from": 2026,
+  "symbol": "AP",
+  "company": "บริษัท เอพี (ไทยแลนด์) จำกัด (มหาชน)",
+  "status": "ok",
+  "checked_at": "2026-12-01T13:16:00+07:00",
+  "last_success_at": "2026-12-01T13:16:00+07:00",
+  "source_url": "https://www.settrade.com/th/equities/quote/AP/rights-benefits",
+  "dividends": [
+    {
+      "xd_date": "2026-05-06",
+      "payment_date": "2026-05-21",
+      "record_date": "2026-05-07",
+      "dps": "0.52",
+      "currency": "THB",
+      "operating_period": "1 ม.ค. 2568 - 31 ธ.ค. 2568",
+      "dividend_source": "ปันผลจากกำไรสุทธิ",
+      "remark": null
+    }
+  ],
+  "note": null
+}

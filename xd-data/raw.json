@@ -1,0 +1,263 @@
+{
+  "checked_at": "2026-12-01T13:16:00+07:00",
+  "year": 2026,
+  "symbols": [
+    {
+      "symbol": "ADVANC",
+      "company": "บริษัท แอดวานซ์ อินโฟร์ เซอร์วิส จำกัด (มหาชน)",
+      "status": "ok",
+      "rows": [
+        {
+          "xd_date": "27 ก.พ. 2569",
+          "payment_date": "30 เม.ย. 2569",
+          "record_date": "2 มี.ค. 2569",
+          "dps": "27.41 บาท",
+          "operating_period": "1 ก.ค. 2568 - 31 ธ.ค. 2568",
+          "dividend_source": "ปันผลจากกำไรสุทธิและกำไรสะสม",
+          "remark": "-"
+        },
+        {
+          "xd_date": "19 ส.ค. 2569",
+          "payment_date": "3 ก.ย. 2569",
+          "record_date": "20 ส.ค. 2569",
+          "dps": "8.69 บาท",
+          "operating_period": "1 ม.ค. 2569 - 30 มิ.ย. 2569",
+          "dividend_source": "ปันผลจากกำไรสุทธิ",
+          "remark": "-"
+        }
+      ]
+    },
+    {
+      "symbol": "AP",
+      "company": "บริษัท เอพี (ไทยแลนด์) จำกัด (มหาชน)",
+      "status": "ok",
+      "rows": [
+        {
+          "xd_date": "6 พ.ค. 2569",
+          "payment_date": "21 พ.ค. 2569",
+          "record_date": "7 พ.ค. 2569",
+          "dps": "0.52 บาท",
+          "operating_period": "1 ม.ค. 2568 - 31 ธ.ค. 2568",
+          "dividend_source": "ปันผลจากกำไรสุทธิ",
+          "remark": "-"
+        }
+      ]
+    },
+    {
+      "symbol": "BCP",
+      "company": "บริษัท บางจาก คอร์ปอเรชั่น จำกัด (มหาชน)",
+      "status": "ok",
+      "rows": [
+        {
+          "xd_date": "2 มี.ค. 2569",
+          "payment_date": "24 เม.ย. 2569",
+          "record_date": "4 มี.ค. 2569",
+          "dps": "1.05 บาท",
+          "operating_period": "-",
+          "dividend_source": "ปันผลจากกำไรสะสม",
+          "remark": "-"
+        },
+        {
+          "xd_date": "7 ก.ย. 2569",
+          "payment_date": "17 ก.ย. 2569",
+          "record_date": "8 ก.ย. 2569",
+          "dps": "3.00 บาท",
+          "operating_period": "-",
+          "dividend_source": "ปันผลจากกำไรสะสม",
+          "remark": "-"
+        }
+      ]
+    },
+    {
+      "symbol": "PTT",
+      "company": "บริษัท ปตท. จำกัด (มหาชน)",
+      "status": "ok",
+      "rows": [
+        {
+          "xd_date": "5 มี.ค. 2569",
+          "payment_date": "28 เม.ย. 2569",
+          "record_date": "6 มี.ค. 2569",
+          "dps": "1.40 บาท",
+          "operating_period": "-",
+          "dividend_source": "ปันผลจากกำไรสะสม",
+          "remark": "-"
+        },
+        {
+          "xd_date": "7 ต.ค. 2569",
+          "payment_date": "22 ต.ค. 2569",
+          "record_date": "8 ต.ค. 2569",
+          "dps": "1.40 บาท",
+          "operating_period": "1 ม.ค. 2569 - 30 มิ.ย. 2569",
+          "dividend_source": "ปันผลจากกำไรสุทธิและกำไรสะสม",
+          "remark": "-"
+        }
+      ]
+    },
+    {
+      "symbol": "PTTEP",
+      "company": "บริษัท ปตท.สำรวจและผลิตปิโตรเลียม จำกัด (มหาชน)",
+      "status": "ok",
+      "rows": [
+        {
+          "xd_date": "23 ก.พ. 2569",
+          "payment_date": "22 เม.ย. 2569",
+          "record_date": "24 ก.พ. 2569",
+          "dps": "4.65 บาท",
+          "operating_period": "-",
+          "dividend_source": "ปันผลจากกำไรสะสม",
+          "remark": "-"
+        },
+        {
+          "xd_date": "14 ส.ค. 2569",
+          "payment_date": "28 ส.ค. 2569",
+          "record_date": "17 ส.ค. 2569",
+          "dps": "4.50 บาท",
+          "operating_period": "1 ม.ค. 2569 - 30 มิ.ย. 2569",
+          "dividend_source": "ปันผลจากกำไรสุทธิและกำไรสะสม",
+          "remark": "-"
+        }
+      ]
+    },
+    {
+      "symbol": "SPALI",
+      "company": "บริษัท ศุภาลัย จำกัด (มหาชน)",
+      "status": "ok",
+      "rows": [
+        {
+          "xd_date": "6 พ.ค. 2569",
+          "payment_date": "19 พ.ค. 2569",
+          "record_date": "7 พ.ค. 2569",
+          "dps": "0.70 บาท",
+          "operating_period": "1 ก.ค. 2568 - 31 ธ.ค. 2568",
+          "dividend_source": "ปันผลจากกำไรสุทธิ",
+          "remark": "-"
+        },
+        {
+          "xd_date": "25 ส.ค. 2569",
+          "payment_date": "10 ก.ย. 2569",
+          "record_date": "26 ส.ค. 2569",
+          "dps": "0.55 บาท",
+          "operating_period": "1 ม.ค. 2569 - 30 มิ.ย. 2569",
+          "dividend_source": "ปันผลจากกำไรสุทธิ",
+          "remark": "-"
+        }
+      ]
+    },
+    {
+      "symbol": "ITC",
+      "company": "บริษัท ไอ-เทล คอร์ปอเรชั่น จำกัด (มหาชน)",
+      "status": "ok",
+      "rows": [
+        {
+          "xd_date": "2 มี.ค. 2569",
+          "payment_date": "24 เม.ย. 2569",
+          "record_date": "4 มี.ค. 2569",
+          "dps": "0.45 บาท",
+          "operating_period": "1 ก.ค. 2568 - 31 ธ.ค. 2568",
+          "dividend_source": "ปันผลจากกำไรสุทธิ",
+          "remark": "-"
+        },
+        {
+          "xd_date": "11 ส.ค. 2569",
+          "payment_date": "26 ส.ค. 2569",
+          "record_date": "13 ส.ค. 2569",
+          "dps": "0.55 บาท",
+          "operating_period": "1 ม.ค. 2569 - 30 มิ.ย. 2569",
+          "dividend_source": "ปันผลจากกำไรสุทธิและกำไรสะสม",
+          "remark": "-"
+        }
+      ]
+    },
+    {
+      "symbol": "WHA",
+      "company": "บริษัท ดับบลิวเอชเอ คอร์ปอเรชั่น จำกัด (มหาชน)",
+      "status": "ok",
+      "rows": [
+        {
+          "xd_date": "11 พ.ค. 2569",
+          "payment_date": "28 พ.ค. 2569",
+          "record_date": "12 พ.ค. 2569",
+          "dps": "0.1438 บาท",
+          "operating_period": "1 ม.ค. 2568 - 31 ธ.ค. 2568",
+          "dividend_source": "ปันผลจากกำไรสุทธิและกำไรสะสม",
+          "remark": "-"
+        },
+        {
+          "xd_date": "26 พ.ย. 2569",
+          "payment_date": "11 ธ.ค. 2569",
+          "record_date": "27 พ.ย. 2569",
+          "dps": "0.0669 บาท",
+          "operating_period": "1 ม.ค. 2569 - 30 ก.ย. 2569",
+          "dividend_source": "ปันผลจากกำไรสุทธิ",
+          "remark": "-"
+        }
+      ]
+    },
+    {
+      "symbol": "TU",
+      "company": "บริษัท ไทยยูเนี่ยน กรุ๊ป จำกัด (มหาชน)",
+      "status": "ok",
+      "rows": [
+        {
+          "xd_date": "2 มี.ค. 2569",
+          "payment_date": "24 เม.ย. 2569",
+          "record_date": "4 มี.ค. 2569",
+          "dps": "0.35 บาท",
+          "operating_period": "1 ก.ค. 2568 - 31 ธ.ค. 2568",
+          "dividend_source": "ปันผลจากกำไรสุทธิ",
+          "remark": "-"
+        },
+        {
+          "xd_date": "14 ส.ค. 2569",
+          "payment_date": "28 ส.ค. 2569",
+          "record_date": "17 ส.ค. 2569",
+          "dps": "0.40 บาท",
+          "operating_period": "1 ม.ค. 2569 - 30 มิ.ย. 2569",
+          "dividend_source": "ปันผลจากกำไรสุทธิและกำไรสะสม",
+          "remark": "-"
+        }
+      ]
+    },
+    {
+      "symbol": "AYUD",
+      "company": "บริษัท อลิอันซ์ อยุธยา แคปปิตอล จำกัด (มหาชน)",
+      "status": "ok",
+      "rows": [
+        {
+          "xd_date": "7 พ.ค. 2569",
+          "payment_date": "29 พ.ค. 2569",
+          "record_date": "8 พ.ค. 2569",
+          "dps": "1.67 บาท",
+          "operating_period": "1 ม.ค. 2568 - 31 ธ.ค. 2568",
+          "dividend_source": "ปันผลจากกำไรสุทธิและกำไรสะสม",
+          "remark": "-"
+        },
+        {
+          "xd_date": "26 ส.ค. 2569",
+          "payment_date": "11 ก.ย. 2569",
+          "record_date": "27 ส.ค. 2569",
+          "dps": "0.90 บาท",
+          "operating_period": "-",
+          "dividend_source": "ปันผลจากกำไรสะสม",
+          "remark": "-"
+        }
+      ]
+    },
+    {
+      "symbol": "CPN",
+      "company": "บริษัท เซ็นทรัลพัฒนา จำกัด (มหาชน)",
+      "status": "ok",
+      "rows": [
+        {
+          "xd_date": "9 มี.ค. 2569",
+          "payment_date": "19 พ.ค. 2569",
+          "record_date": "10 มี.ค. 2569",
+          "dps": "2.40 บาท",
+          "operating_period": "1 ม.ค. 2568 - 31 ธ.ค. 2568",
+          "dividend_source": "ปันผลจากกำไรสุทธิ",
+          "remark": "-"
+        }
+      ]
+    }
+  ]
+}
