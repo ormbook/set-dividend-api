@@ -82,3 +82,26 @@ def test_api_key_enforced_when_configured():
 def test_healthz_needs_no_key():
     settings = Settings(api_keys=frozenset({"secret"}))
     assert make_client({}, settings).get("/healthz").status_code == 200
+
+
+def test_api_key_accepted_as_query_param_for_browser_use():
+    settings = Settings(api_keys=frozenset({"secret"}))
+    client = make_client(routes_for("PTT"), settings)
+    assert client.get("/v1/dividends", params={"symbol": "PTT", "key": "wrong"}).status_code == 401
+    ok = client.get("/v1/dividends", params={"symbol": "PTT", "key": "secret"})
+    assert ok.status_code == 200
+    body = ok.json()["results"][0]
+    assert isinstance(body["year"], int)
+    assert isinstance(body["dividends"], list)
+
+
+def test_year_param_filters_and_validates():
+    client = make_client(routes_for("PTT"))
+    r = client.get("/v1/dividends", params={"symbol": "PTT", "year": 2026})
+    assert r.status_code == 200
+    item = r.json()["results"][0]
+    assert item["year"] == 2026
+    assert item["dividends"] == [
+        {"xd_date": "2026-11-20", "payment_date": "2026-12-18", "record_date": None, "dps": "2.5", "currency": None}
+    ]
+    assert client.get("/v1/dividends", params={"symbol": "PTT", "year": 1999}).status_code == 422
