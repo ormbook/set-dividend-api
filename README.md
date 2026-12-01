@@ -18,10 +18,26 @@ Docker: `docker build -t set-dividend-api . && docker run -p 8000:8000 --env-fil
 
 ## เรียกใช้
 
+**ผ่าน browser** (ใส่ key ใน URL):
+
+```
+https://set-dividend-api.onrender.com/v1/dividends?symbol=ADVANC,PTT,PTTEP,BCP&key=<key>
+```
+
+**ผ่านโปรแกรม** (ส่ง key ทาง header ปลอดภัยกว่า เพราะ URL มักถูกเก็บใน log/ประวัติ browser):
+
 ```
 GET /v1/dividends?symbol=ADVANC,PTT,GULF
 X-API-Key: <key>
 ```
+
+พารามิเตอร์:
+- `symbol` (จำเป็น) คั่นด้วยคอมมา สูงสุด 50 ตัว
+- `year` (ไม่บังคับ) ปี ค.ศ. ของ XD date ที่ต้องการให้แสดงใน `dividends` ค่าเริ่มต้นคือปีปัจจุบัน (เวลาไทย)
+- `key` หรือ header `X-API-Key` (ต้องมีเมื่อตั้ง `API_KEYS`)
+
+`dividends` คือ **ทุกงวด XD ในปีที่ขอ** เรียงจากเก่าไปใหม่ แต่ละงวดมี `xd_date`, `payment_date`, `record_date`, `dps`, `currency`
+ส่วน `dps` / `xd_date` / `payment_date` ระดับบนคืองวดเดียวที่เลือกตามกติกาด้านล่าง (คงไว้ให้ระบบเดิมใช้ต่อได้)
 
 ```json
 {
@@ -34,6 +50,11 @@ X-API-Key: <key>
       "xd_date": "2026-11-20",
       "payment_date": "2026-12-18",
       "paid_up_shares": 28562996250,
+      "year": 2026,
+      "dividends": [
+        {"xd_date": "2026-02-20", "payment_date": "2026-04-30", "record_date": "2026-02-23", "dps": "1.4", "currency": "Baht"},
+        {"xd_date": "2026-11-20", "payment_date": "2026-12-18", "record_date": null, "dps": "2.5", "currency": "Baht"}
+      ],
       "warnings": []
     }
   ],
@@ -55,6 +76,7 @@ X-API-Key: <key>
 - `NO_DIVIDEND_FOUND` ไม่พบงวดปันผลเลย
 - `NO_CASH_DIVIDEND_AMOUNT` พบงวด XD แต่ไม่มีจำนวนเงินสด (เช่น หุ้นปันผล)
 - `PAID_UP_SHARES_NOT_FOUND` ไม่พบฟิลด์ paid-up share ใน payload
+- `NO_DIVIDEND_IN_YEAR` ไม่มีงวด XD ในปีที่ขอ (`dividends` เป็น `[]`)
 
 ทีมที่เก็บ snapshot ควรเก็บ `warnings` ไว้ด้วย และเฝ้าดูถ้ามีเยอะผิดปกติ (มักแปลว่า SET เปลี่ยนรูปแบบข้อมูล)
 

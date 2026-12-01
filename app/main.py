@@ -38,6 +38,13 @@ def create_app(settings: Settings | None = None, fetcher: Any = None) -> FastAPI
     if fetcher is not None:
         app.state.fetcher = fetcher
 
+    class DividendEvent(BaseModel):
+        xd_date: date
+        payment_date: date | None
+        record_date: date | None
+        dps: str | None
+        currency: str | None
+
     class DividendItem(BaseModel):
         symbol: str
         dps: str | None
@@ -45,6 +52,8 @@ def create_app(settings: Settings | None = None, fetcher: Any = None) -> FastAPI
         xd_date: date | None
         payment_date: date | None
         paid_up_shares: int | None
+        year: int
+        dividends: list[DividendEvent]
         warnings: list[str]
 
     class ErrorItem(BaseModel):
@@ -57,11 +66,16 @@ def create_app(settings: Settings | None = None, fetcher: Any = None) -> FastAPI
         results: list[DividendItem]
         errors: list[ErrorItem]
 
-    def require_key(request: Request, x_api_key: str | None = Header(default=None)) -> None:
+    def require_key(
+        request: Request,
+        x_api_key: str | None = Header(default=None),
+        key: str | None = Query(default=None, description="API key (for browser use; same as X-API-Key)"),
+    ) -> None:
         keys = request.app.state.settings.api_keys
         if not keys:
             return  # auth disabled (local dev)
-        if not x_api_key or not any(secrets.compare_digest(x_api_key, k) for k in keys):
+        supplied = x_api_key or key
+        if not supplied or not any(secrets.compare_digest(supplied, k) for k in keys):
             raise HTTPException(401, "missing or invalid X-API-Key")
 
     @app.get("/healthz")
@@ -72,6 +86,9 @@ def create_app(settings: Settings | None = None, fetcher: Any = None) -> FastAPI
     async def dividends(
         request: Request,
         symbol: str = Query(..., description="Comma-separated, e.g. ADVANC,PTT,GULF"),
+        year: int | None = Query(
+            default=None, ge=2000, le=2100, description="Gregorian year of XD dates to list (default: this year, Asia/Bangkok)"
+        ),
     ) -> DividendResponse:
         settings: Settings = request.app.state.settings
         symbols = list(dict.fromkeys(s.strip().upper() for s in symbol.split(",") if s.strip()))
@@ -82,7 +99,7 @@ def create_app(settings: Settings | None = None, fetcher: Any = None) -> FastAPI
             raise HTTPException(400, f"invalid symbol(s): {bad}")
 
         now = datetime.now(TZ)
-        results, errors = await fetch_many(symbols, request.app.state.fetcher, settings, now.date())
+        results, errors = await fetch_many(symbols, request.app.state.fetcher, settings, now.date(), year)
         if errors and not results and all(e["code"] == "NOT_FOUND" for e in errors):
             raise HTTPException(404, "none of the requested symbols were found")
         order = {s: i for i, s in enumerate(symbols)}

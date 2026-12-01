@@ -18,6 +18,7 @@ KEYS_CA_TYPE = ("caType", "type")
 KEYS_DIVIDEND = ("dividend", "dividendPerShare", "dps")
 KEYS_XD_DATE = ("xDate", "xdDate", "exDate", "xd")
 KEYS_PAYMENT_DATE = ("paymentDate", "payDate", "dividendPaymentDate")
+KEYS_RECORD_DATE = ("recordDate", "recordDateTime", "rdDate")
 KEYS_CURRENCY = ("currency",)
 KEYS_PAID_UP = (
     "paidUpShare",
@@ -109,14 +110,8 @@ def unwrap_list(payload: Any) -> list[dict[str, Any]]:
     raise SetParseError("corporate action payload is neither a list nor a wrapped list")
 
 
-def select_dividend(actions: list[dict[str, Any]], today: date) -> dict[str, Any] | None:
-    """Choose ONE dividend event using a fixed, documented rule.
-
-    1. Only XD (dividend) events that have an XD date.
-    2. Prefer events with a cash amount over those without (e.g. stock dividends).
-    3. Prefer the nearest upcoming/ongoing XD date (>= today); if there is none,
-       the most recent past one.
-    """
+def parse_dividend_events(actions: list[dict[str, Any]]) -> list[dict[str, Any]]:
+    """All XD (dividend) events that have an XD date, oldest first."""
     events: list[dict[str, Any]] = []
     for action in actions:
         ca_type = pick(action, KEYS_CA_TYPE)
@@ -134,18 +129,37 @@ def select_dividend(actions: list[dict[str, Any]], today: date) -> dict[str, Any
                 "dps": dps,
                 "xd_date": xd,
                 "payment_date": pay,
+                "record_date": parse_date(pick(action, KEYS_RECORD_DATE)),
                 "currency": pick(action, KEYS_CURRENCY),
             }
         )
+    events.sort(key=lambda e: e["xd_date"])
+    return events
+
+
+def dividends_in_year(events: list[dict[str, Any]], year: int) -> list[dict[str, Any]]:
+    """Every dividend event whose XD date falls in `year` (Gregorian), oldest first."""
+    return [e for e in events if e["xd_date"].year == year]
+
+
+def select_dividend(actions: list[dict[str, Any]], today: date) -> dict[str, Any] | None:
+    """Choose ONE dividend event using a fixed, documented rule.
+
+    1. Only XD (dividend) events that have an XD date.
+    2. Prefer events with a cash amount over those without (e.g. stock dividends).
+    3. Prefer the nearest upcoming/ongoing XD date (>= today); if there is none,
+       the most recent past one.
+    """
+    events = parse_dividend_events(actions)
     if not events:
         return None
 
     with_cash = [e for e in events if e["dps"] is not None]
     pool = with_cash or events
-    upcoming = sorted((e for e in pool if e["xd_date"] >= today), key=lambda e: e["xd_date"])
+    upcoming = [e for e in pool if e["xd_date"] >= today]
     if upcoming:
         return upcoming[0]
-    return max(pool, key=lambda e: e["xd_date"])
+    return pool[-1]
 
 
 def extract_paid_up(profile: Any) -> int | None:

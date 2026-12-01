@@ -45,8 +45,46 @@ def test_fetch_symbol_happy_path():
         "xd_date": date(2026, 11, 20),
         "payment_date": date(2026, 12, 18),
         "paid_up_shares": 28562996250,
+        "year": 2026,
+        "dividends": [
+            {
+                "xd_date": date(2026, 11, 20),
+                "payment_date": date(2026, 12, 18),
+                "record_date": None,
+                "dps": "2.5",
+                "currency": "Baht",
+            }
+        ],
         "warnings": [],
     }
+
+
+TWO_YEARS_CA = [
+    {"caType": "XD", "xDate": "2026-08-19", "paymentDate": "2026-09-05", "dividend": "8.69"},
+    {"caType": "XM", "xDate": "2026-02-27"},
+    {"caType": "XD", "xDate": "2026-02-27", "paymentDate": "2026-04-24", "recordDate": "2026-03-02", "dividend": "27.41"},
+    {"caType": "XD", "xDate": "2025-08-19", "paymentDate": "2025-09-05", "dividend": "6.89"},
+]
+
+
+def test_dividends_lists_every_xd_of_the_year_oldest_first():
+    f = FakeFetcher({ca_path("ADVANC"): TWO_YEARS_CA, pf_path("ADVANC"): {"paidUpShare": 1}})
+    out = asyncio.run(fetch_symbol("ADVANC", f, S, TODAY))
+    assert out["year"] == 2026
+    assert [(d["xd_date"], d["dps"]) for d in out["dividends"]] == [
+        (date(2026, 2, 27), "27.41"),
+        (date(2026, 8, 19), "8.69"),
+    ]
+    assert out["dividends"][0]["record_date"] == date(2026, 3, 2)
+    assert out["dividends"][0]["payment_date"] == date(2026, 4, 24)
+
+
+def test_dividends_for_explicit_year_and_empty_year_warning():
+    f = FakeFetcher({ca_path("ADVANC"): TWO_YEARS_CA, pf_path("ADVANC"): {"paidUpShare": 1}})
+    out = asyncio.run(fetch_symbol("ADVANC", f, S, TODAY, 2025))
+    assert [d["dps"] for d in out["dividends"]] == ["6.89"]
+    none = asyncio.run(fetch_symbol("ADVANC", f, S, TODAY, 2024))
+    assert none["dividends"] == [] and "NO_DIVIDEND_IN_YEAR" in none["warnings"]
 
 
 def test_missing_paid_up_gives_null_and_warning_not_error():
